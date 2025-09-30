@@ -35,9 +35,8 @@ Passionate about leveraging data to unlock insights across healthcare, finance, 
 
 Explore hands-on projects showcasing the practical application of data science and analytics skills:
 
-- [Web Marketing KPI Dashboard - Power BI](https://github.com/vishwaschaudhary/web-marketing-kpi-dashboard)
-- [Lending Club Loan Default Prediction \& Credit Risk Modeling](https://github.com/vishwaschaudhary/mlproject)
-- [Web Scraper for E-commerce Price Tracking](https://github.com/vishwaschaudhary/Web-Scraper)
+- [Web Marketing KPI Dashboard - Power BI](https://github.com/vishwaschaudhary/Web-Marketing-Dashboard)
+- [Lending Club Loan Default Prediction \& Credit Risk Modeling](https://github.com/vishwaschaudhary/Fraud-detection)
 - [Olympics Data Analysis and Visualization](https://github.com/vishwaschaudhary/Olympics-analysis)
 - [Laptop Price Prediction using Machine Learning](https://github.com/vishwaschaudhary/Laptop-price-predictor)
 - [Student Dropout Prediction using Machine Learning](https://github.com/vishwaschaudhary/Student-dropout-predictor)
